@@ -16,7 +16,7 @@
 
 ## 在造
 
-| | |
+| 仓库 | 是什么 |
 | --- | --- |
 | [PasT.github.io](https://github.com/AhPasT/PasT.github.io) | 站点本体。Hexo 7，一份手写的 `past.css` 管明暗双模，不挂框架。源码在 `hexo-source`，产物在 `main`。 |
 | [bazi-mingli](https://github.com/AhPasT/bazi-mingli) | 四柱推命的技能包，给模型用：规则、参考、脚本，每条结论都要标依据。 |
